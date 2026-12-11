@@ -1,0 +1,29 @@
+# Large model weights, embeddings, and bioinformatics binaries
+*.h5
+*.pt
+*.pth
+*.onnx
+*.onnx.data
+*.fasta.gz
+*.tsv.gz
+*.fastq.gz
+
+# Working, model, and output directories
+work/
+models/
+out/
+
+# Python / Jupyter / Environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+.env
+dist/
+build/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

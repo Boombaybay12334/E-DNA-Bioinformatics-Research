@@ -1,0 +1,22 @@
+# Core ML & Deep Learning
+torch>=2.2.0
+numpy>=1.26.0
+scipy>=1.12.0
+scikit-learn>=1.4.0
+pandas>=2.2.0
+h5py>=3.10.0
+
+# RNA Foundation Model (RiNALMo-giga) & Hugging Face
+multimolecule>=0.2.3
+transformers>=4.40.0
+huggingface_hub>=0.23.0
+
+# ONNX Export & Verification
+onnx>=1.16.0
+onnxruntime>=1.18.0
+
+# Utilities & Service
+tqdm>=4.66.0
+PyYAML>=6.0.1
+fastapi>=0.110.0
+uvicorn>=0.29.0
