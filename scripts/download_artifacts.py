@@ -44,7 +44,7 @@ def main():
     ap = argparse.ArgumentParser(description="Download RiNALMo-HierAttn-Ens3 prod_full_pr2 artifacts.")
     ap.add_argument(
         "--repo-id",
-        default=os.environ.get("EDNA_HF_REPO", "abhinav/rinalmo-hier-attn-pr2"),
+        default=os.environ.get("EDNA_HF_REPO", "Abhinav12334/rinalmo-hier-attn-pr2"),
         help="Hugging Face Hub repository ID hosting prod_full_pr2 artifacts",
     )
     ap.add_argument("--revision", default="main", help="HF Hub branch/tag/commit")
