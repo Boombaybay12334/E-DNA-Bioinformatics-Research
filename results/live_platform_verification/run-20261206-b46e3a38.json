@@ -1,0 +1,31 @@
+{
+  "run_id": "run-20261206-b46e3a38",
+  "date": "2026-12-06",
+  "platform_url": "https://e-dna-sigma.vercel.app/",
+  "status": "Completed",
+  "model": "RiNALMo-HierAttn-Ens3 (vprod_full_pr2_v1.0)",
+  "mode": "Abundance-Weighted",
+  "tau": 0.60,
+  "classification_summary": {
+    "total_asvs": 100,
+    "genus_resolved": 76,
+    "genus_resolved_pct": 76.0,
+    "partially_assigned": 24,
+    "unassigned_at_root": 0,
+    "qc_rejected": 0
+  },
+  "aggregate_kpis": {
+    "total_samples": 5,
+    "total_reads": 1539673,
+    "mean_shannon": 2.910,
+    "mean_simpson": 0.906,
+    "mean_novel_read_share": 0.216
+  },
+  "samples": [
+    {"sample_id": "X000001235", "total_reads": 169492, "observed_asvs": 69, "assigned_genera": 29, "shannon": 3.609, "simpson": 0.966},
+    {"sample_id": "X000001334", "total_reads": 333658, "observed_asvs": 54, "assigned_genera": 23, "shannon": 2.486, "simpson": 0.861},
+    {"sample_id": "X000001338", "total_reads": 432145, "observed_asvs": 62, "assigned_genera": 25, "shannon": 2.401, "simpson": 0.843},
+    {"sample_id": "X000001343", "total_reads": 346801, "observed_asvs": 62, "assigned_genera": 25, "shannon": 3.125, "simpson": 0.938},
+    {"sample_id": "X000001727", "total_reads": 257577, "observed_asvs": null, "assigned_genera": 21, "shannon": null, "simpson": null}
+  ]
+}
