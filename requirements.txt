@@ -20,3 +20,7 @@ tqdm>=4.66.0
 PyYAML>=6.0.1
 fastapi>=0.110.0
 uvicorn>=0.29.0
+
+onnx
+onnxruntime
+onnxscript
